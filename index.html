@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Tip Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Welcome to My Tip Calculator!</h1>
+
+        <h2>Please enter a subtotal amount:</h2>
+        <input type="number" id="subtotalInput" placeholder="Subtotal">
+
+        <h3>Please enter a tip percentage:</h3>
+        <input type="number" id="tipPercentage" placeholder="Tip">
+
+        <br><br>
+        <button onclick="calculateTip()">Calculate</button>
+
+        <h4>Results:</h4>
+        <p>Meal Cost: $<span id="mealCost"></span></p>
+        <p>Tip Percent: <span id="tipPercent"></span></p>
+        <p>Tip Amount: <span id="tipAmount"></span></p>
+        <p>Total Cost: <span id="totalCost"></span></p>
+
+        <script src="script.js"></script>
+    </body>
+</html>
