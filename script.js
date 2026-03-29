@@ -7,6 +7,16 @@ function calculateTip() {
         return;
     }
 
+    if (isNaN(subtotal) || subtotal <= 0){
+        alert("Please enter a valid subtotal greater than 0.");
+        return;
+    }
+
+    if (isNaN(tipPercent) || tipPercent <= 0) {
+        alert("Please enter a valid tip percentage greater than 0");
+        return;
+    }
+
     let tipAmount = subtotal * (tipPercent/100);
     let total = subtotal + tipAmount;
 
